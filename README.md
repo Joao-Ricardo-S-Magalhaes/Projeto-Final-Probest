@@ -15,7 +15,7 @@ Projeto-Final-Probest/
 │   ├── ndt_tests_corrigido.csv      # Dataset bruto fornecido (7.087 registros)
 │   └── ndt_tests_limpo.csv          # Dataset decodificado e limpo (7.080 registros)
 ├── outputs/
-│   ├── resumo_resultados.json       # Síntese estruturada de todas as métricas do pipeline
+│   ├── resumo_resultados.json       # Síntese estruturada JSON (RFC 8259) de todo o pipeline
 │   ├── tables/
 │   │   ├── eda_overall.csv          # Estatísticas descritivas globais
 │   │   ├── eda_by_client.csv        # Estatísticas descritivas por cliente (13 clientes)
@@ -23,23 +23,31 @@ Projeto-Final-Probest/
 │   │   ├── mle_estimates.csv        # Estimativas MLE, log-verossimilhança e teste KS
 │   │   ├── bayesian_results.csv     # Hiperparâmetros da posterior e preditiva vs teste (30%)
 │   │   ├── mle_vs_bayes.csv         # Comparação direta entre MLE e média da posterior (treino)
+│   │   ├── prior_sensitivity.csv    # Experimento de sensibilidade à prior (Fraca/Moderada/Forte)
 │   │   └── lrt_results.csv          # Estatísticas W_obs, valor-p e decisão dos testes LRT
 │   └── figures/
 │       ├── eda/                     # Histogramas, boxplots e scatter plots exploratórios
 │       ├── mle/                     # Curvas ajustadas e QQ-plots diagnósticos
-│       ├── bayesian/                # Preditivas posteriores vs teste e comparação MLE vs Bayes
+│       ├── bayesian/                # Preditivas posteriores, MLE vs Bayes e sensibilidade à prior
 │       └── lrt/                     # Comparação visual dos testes LRT (client08 vs client13)
+├── scripts/
+│   └── build_report.py              # Converte RELATORIO.md em RELATORIO.html (pronto para PDF)
 ├── src/
 │   ├── __init__.py
-│   ├── config.py                    # Constantes, rótulos e hiperparâmetros compartilhados
-│   ├── preprocessing.py             # Decodificação da formatação PT-BR e limpeza de sentinelas
+│   ├── config.py                    # Constantes, rótulos e paleta compartilhada
+│   ├── models.py                    # Dataclasses tipadas (PipelineConfig, MLEResult, LRTResult, etc.)
+│   ├── plotting.py                  # Helpers compartilhados de estilo e grades Matplotlib
+│   ├── preprocessing.py             # Decodificação vetorizada (PT-BR), cache e limpeza
 │   ├── eda.py                       # Análise Exploratória de Dados (Seção 3.1)
 │   ├── mle.py                       # Estimação por Máxima Verossimilhança e diagnósticos (Seção 3.2)
-│   ├── bayesian.py                  # Inferência Bayesiana conjugada e preditiva (Seções 3.3 e 4)
+│   ├── bayesian.py                  # Inferência Bayesiana conjugada, preditiva e sensibilidade
 │   └── hypothesis_testing.py        # Testes de Razão de Verossimilhança — Parte 2 (Seção 6)
+├── tests/
+│   ├── test_preprocessing.py        # Testes do decodificador PT-BR e invariantes do dataset
+│   └── test_stats_and_models.py     # Testes de quantis, MLE, Bayes, LRT e JSON estrito
 ├── .gitignore
-├── main.py                          # Orquestrador principal do pipeline completo
-├── requirements.txt                 # Dependências Python
+├── main.py                          # Orquestrador CLI com logging e exportação JSON estrita
+├── requirements.txt                 # Dependências Python (inclui pytest)
 ├── RELATORIO.md                     # Relatório completo (Parte 1 e Parte 2)
 ├── RELATORIO.html                   # Versão formatada do relatório pronta para impressão/PDF
 └── README.md                        # Documentação do código e resumo dos resultados
@@ -51,15 +59,29 @@ Projeto-Final-Probest/
 
 ### Pré-requisitos
 - Python 3.10+ (executado e verificado em Python 3.14.4)
-- Bibliotecas listadas em `requirements.txt` (`numpy`, `pandas`, `scipy`, `matplotlib`)
+- Bibliotecas listadas em `requirements.txt` (`numpy`, `pandas`, `scipy`, `matplotlib`, `pytest`)
 
-### Instalação e Execução
+### Instalação, Execução e Opções de CLI
 ```bash
 pip install -r requirements.txt
+
+# Pipeline completo padrão (client08 vs client13, gera tabelas, gráficos e JSON)
 python main.py
+
+# Execução rápida usando cache do CSV limpo e sem gerar PNGs
+python main.py --use-clean-cache --skip-plots
+
+# Comparar outro par de clientes dentro de um servidor específico
+python main.py --clients client01 client10 --server server07 --alpha 0.01
+
+# Regenerar RELATORIO.html a partir de RELATORIO.md
+python scripts/build_report.py
+
+# Executar suíte de testes unitários
+python -m pytest -v
 ```
 
-O script `main.py` executa todas as etapas em sequência, imprime os resumos numéricos no terminal e salva todas as tabelas em `outputs/tables/`, figuras em `outputs/figures/` e o resumo consolidado em `outputs/resumo_resultados.json`.
+O script `main.py` executa todas as etapas com `logging` cronometrado e salva as tabelas em `outputs/tables/`, as figuras em `outputs/figures/` e o consolidado em JSON estrito (`allow_nan=False`) em `outputs/resumo_resultados.json`.
 
 ---
 

@@ -1,4 +1,25 @@
 {
+  "config": {
+    "selected_clients": [
+      "client08",
+      "client13"
+    ],
+    "server_filter": null,
+    "loss_fixed_packets": 1000,
+    "train_fraction": 0.7,
+    "alpha": 0.05,
+    "priors": {
+      "normal_mu0": 0.05,
+      "normal_tau0_sq": 0.01,
+      "beta_a0": 1.0,
+      "beta_b0": 1.0,
+      "gamma_a0": 1.0,
+      "gamma_b0": 1.0
+    },
+    "skip_plots": false,
+    "use_clean_cache": false,
+    "run_sensitivity": true
+  },
   "metadata": {
     "n_raw": 7087,
     "n_dropped": 7,
@@ -7,6 +28,7 @@
     "n_servers": 7,
     "date_min": "2025-08-01 00:02:31+00:00",
     "date_max": "2025-08-30 23:54:52+00:00",
+    "loaded_from_cache": false,
     "ranges": {
       "download_throughput_mbps": {
         "min": 100.15245659831099,
@@ -159,7 +181,7 @@
       "param1_value": 0.045670908479999994,
       "param2_name": "sigma2",
       "param2_value": 0.004033654803408039,
-      "beta_rate_bps": NaN,
+      "beta_rate_bps": null,
       "log_likelihood": 836.0016714031374,
       "ks_stat": 0.370224552390851,
       "ks_pvalue": 2.2858010659554705e-77
@@ -173,7 +195,7 @@
       "param1_value": 0.04077692479999997,
       "param2_name": "sigma2",
       "param2_value": 0.003854800150139941,
-      "beta_rate_bps": NaN,
+      "beta_rate_bps": null,
       "log_likelihood": 850.1747026965531,
       "ks_stat": 0.41003700137103416,
       "ks_pvalue": 1.5193320332555036e-95
@@ -187,7 +209,7 @@
       "param1_value": 0.009632,
       "param2_name": "n_t",
       "param2_value": 1000.0,
-      "beta_rate_bps": NaN,
+      "beta_rate_bps": null,
       "log_likelihood": -5051.977617360509,
       "ks_stat": 0.52185882506664,
       "ks_pvalue": 6.164841486831737e-159
@@ -229,7 +251,7 @@
       "param1_value": 0.011472936490683228,
       "param2_name": "sigma2",
       "param2_value": 7.519073941199482e-06,
-      "beta_rate_bps": NaN,
+      "beta_rate_bps": null,
       "log_likelihood": 2885.1813433484676,
       "ks_stat": 0.14872791501702215,
       "ks_pvalue": 6.716765035648458e-13
@@ -243,7 +265,7 @@
       "param1_value": 0.01274953369565216,
       "param2_name": "sigma2",
       "param2_value": 8.86055612245157e-06,
-      "beta_rate_bps": NaN,
+      "beta_rate_bps": null,
       "log_likelihood": 2832.3197154860163,
       "ks_stat": 0.19615915693820463,
       "ks_pvalue": 3.463418134993157e-22
@@ -257,7 +279,7 @@
       "param1_value": 0.009670807453416148,
       "param2_name": "n_t",
       "param2_value": 1000.0,
-      "beta_rate_bps": NaN,
+      "beta_rate_bps": null,
       "log_likelihood": -4985.14977363117,
       "ks_stat": 0.6272677729874474,
       "ks_pvalue": 1.46201458508996e-245
@@ -283,10 +305,10 @@
       "test_var": 114740.9098925024,
       "abs_err_mean": 293.3495204824852,
       "rel_err_mean_pct": 48.57772044191484,
-      "pred_mean_count": NaN,
-      "pred_var_count": NaN,
-      "test_mean_count": NaN,
-      "test_var_count": NaN
+      "pred_mean_count": null,
+      "pred_var_count": null,
+      "test_mean_count": null,
+      "test_var_count": null
     },
     {
       "client": "client08",
@@ -307,10 +329,10 @@
       "test_var": 66753.6340721816,
       "abs_err_mean": 354.98611626818615,
       "rel_err_mean_pct": 63.34343235125779,
-      "pred_mean_count": NaN,
-      "pred_var_count": NaN,
-      "test_mean_count": NaN,
-      "test_var_count": NaN
+      "pred_mean_count": null,
+      "pred_var_count": null,
+      "test_mean_count": null,
+      "test_var_count": null
     },
     {
       "client": "client08",
@@ -331,10 +353,10 @@
       "test_var": 0.0025009267201684953,
       "abs_err_mean": 0.006570608421846695,
       "rel_err_mean_pct": 15.995248528070336,
-      "pred_mean_count": NaN,
-      "pred_var_count": NaN,
-      "test_mean_count": NaN,
-      "test_var_count": NaN
+      "pred_mean_count": null,
+      "pred_var_count": null,
+      "test_mean_count": null,
+      "test_var_count": null
     },
     {
       "client": "client08",
@@ -355,10 +377,10 @@
       "test_var": 0.0026139284716514945,
       "abs_err_mean": 0.001801164723916733,
       "rel_err_mean_pct": 4.557182275415849,
-      "pred_mean_count": NaN,
-      "pred_var_count": NaN,
-      "test_mean_count": NaN,
-      "test_var_count": NaN
+      "pred_mean_count": null,
+      "pred_var_count": null,
+      "test_mean_count": null,
+      "test_var_count": null
     },
     {
       "client": "client08",
@@ -403,10 +425,10 @@
       "test_var": 466.77805565712305,
       "abs_err_mean": 0.5836983319843512,
       "rel_err_mean_pct": 0.09834404795353452,
-      "pred_mean_count": NaN,
-      "pred_var_count": NaN,
-      "test_mean_count": NaN,
-      "test_var_count": NaN
+      "pred_mean_count": null,
+      "pred_var_count": null,
+      "test_mean_count": null,
+      "test_var_count": null
     },
     {
       "client": "client13",
@@ -427,10 +449,10 @@
       "test_var": 503.26404539714247,
       "abs_err_mean": 0.8331571842380754,
       "rel_err_mean_pct": 0.280223058017554,
-      "pred_mean_count": NaN,
-      "pred_var_count": NaN,
-      "test_mean_count": NaN,
-      "test_var_count": NaN
+      "pred_mean_count": null,
+      "pred_var_count": null,
+      "test_mean_count": null,
+      "test_var_count": null
     },
     {
       "client": "client13",
@@ -451,10 +473,10 @@
       "test_var": 6.98219746369638e-06,
       "abs_err_mean": 1.0791548826166383e-05,
       "rel_err_mean_pct": 0.09412239470470962,
-      "pred_mean_count": NaN,
-      "pred_var_count": NaN,
-      "test_mean_count": NaN,
-      "test_var_count": NaN
+      "pred_mean_count": null,
+      "pred_var_count": null,
+      "test_mean_count": null,
+      "test_var_count": null
     },
     {
       "client": "client13",
@@ -475,10 +497,10 @@
       "test_var": 9.217738877991844e-06,
       "abs_err_mean": 0.0001339093121597145,
       "rel_err_mean_pct": 1.0580686228092715,
-      "pred_mean_count": NaN,
-      "pred_var_count": NaN,
-      "test_mean_count": NaN,
-      "test_var_count": NaN
+      "pred_mean_count": null,
+      "pred_var_count": null,
+      "test_mean_count": null,
+      "test_var_count": null
     },
     {
       "client": "client13",
@@ -595,6 +617,272 @@
       "bayes_post_mean": 0.009871067239701157,
       "diff_bayes_minus_mle": 2.178350812268373e-06,
       "rel_diff_pct": 0.022072908478287953
+    }
+  ],
+  "prior_sensitivity": [
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 10,
+      "prior_regime": "Fraca",
+      "prior_desc": "N(mu0=0.05, tau0^2=0.01)",
+      "mle_est": 0.0729912,
+      "bayes_post_mean": 0.07104886058122192,
+      "ratio_bayes_over_mle": 0.9733894028488629
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 10,
+      "prior_regime": "Fraca",
+      "prior_desc": "Gamma(a0=1.0, b0=1.0) em beta",
+      "mle_est": 0.0564279562823763,
+      "bayes_post_mean": 0.056534281933006095,
+      "ratio_bayes_over_mle": 1.0018842725775452
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 10,
+      "prior_regime": "Moderada",
+      "prior_desc": "N(mu0=0.1, tau0^2=0.0004)",
+      "mle_est": 0.0729912,
+      "bayes_post_mean": 0.09183269442204801,
+      "ratio_bayes_over_mle": 1.2581337808125912
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 10,
+      "prior_regime": "Moderada",
+      "prior_desc": "Gamma(a0=50.0, b0=5000.0) em beta",
+      "mle_est": 0.0564279562823763,
+      "bayes_post_mean": 0.039695182793151686,
+      "ratio_bayes_over_mle": 0.7034666042929039
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 10,
+      "prior_regime": "Forte",
+      "prior_desc": "N(mu0=0.1, tau0^2=2.5e-05)",
+      "mle_est": 0.0729912,
+      "bayes_post_mean": 0.09928757466541044,
+      "ratio_bayes_over_mle": 1.3602677400208578
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 10,
+      "prior_regime": "Forte",
+      "prior_desc": "Gamma(a0=500.0, b0=50000.0) em beta",
+      "mle_est": 0.0564279562823763,
+      "bayes_post_mean": 0.016997595329082876,
+      "ratio_bayes_over_mle": 0.3012264921313764
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 30,
+      "prior_regime": "Fraca",
+      "prior_desc": "N(mu0=0.05, tau0^2=0.01)",
+      "mle_est": 0.07300503333333334,
+      "bayes_post_mean": 0.07231695638083568,
+      "ratio_bayes_over_mle": 0.9905749381778106
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 30,
+      "prior_regime": "Fraca",
+      "prior_desc": "Gamma(a0=1.0, b0=1.0) em beta",
+      "mle_est": 0.047058016258547594,
+      "bayes_post_mean": 0.04709474529160315,
+      "ratio_bayes_over_mle": 1.0007805053416141
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 30,
+      "prior_regime": "Moderada",
+      "prior_desc": "N(mu0=0.1, tau0^2=0.0004)",
+      "mle_est": 0.07300503333333334,
+      "bayes_post_mean": 0.08475550191058802,
+      "ratio_bayes_over_mle": 1.1609542252190101
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 30,
+      "prior_regime": "Moderada",
+      "prior_desc": "Gamma(a0=50.0, b0=5000.0) em beta",
+      "mle_est": 0.047058016258547594,
+      "bayes_post_mean": 0.04107013802543752,
+      "ratio_bayes_over_mle": 0.8727554047282552
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 30,
+      "prior_regime": "Forte",
+      "prior_desc": "N(mu0=0.1, tau0^2=2.5e-05)",
+      "mle_est": 0.07300503333333334,
+      "bayes_post_mean": 0.09797529801803556,
+      "ratio_bayes_over_mle": 1.3420348371144577
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 30,
+      "prior_regime": "Forte",
+      "prior_desc": "Gamma(a0=500.0, b0=50000.0) em beta",
+      "mle_est": 0.047058016258547594,
+      "bayes_post_mean": 0.02265982790766804,
+      "ratio_bayes_over_mle": 0.48152960344035156
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 100,
+      "prior_regime": "Fraca",
+      "prior_desc": "N(mu0=0.05, tau0^2=0.01)",
+      "mle_est": 0.07712716,
+      "bayes_post_mean": 0.07686765485671095,
+      "ratio_bayes_over_mle": 0.9966353597968725
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 100,
+      "prior_regime": "Fraca",
+      "prior_desc": "Gamma(a0=1.0, b0=1.0) em beta",
+      "mle_est": 0.04830788397154755,
+      "bayes_post_mean": 0.048318900764827664,
+      "ratio_bayes_over_mle": 1.0002280537331465
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 100,
+      "prior_regime": "Moderada",
+      "prior_desc": "N(mu0=0.1, tau0^2=0.0004)",
+      "mle_est": 0.07712716,
+      "bayes_post_mean": 0.08157594517708744,
+      "ratio_bayes_over_mle": 1.0576811745316104
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 100,
+      "prior_regime": "Moderada",
+      "prior_desc": "Gamma(a0=50.0, b0=5000.0) em beta",
+      "mle_est": 0.04830788397154755,
+      "bayes_post_mean": 0.04621191315810513,
+      "ratio_bayes_over_mle": 0.9566122412921895
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 100,
+      "prior_regime": "Forte",
+      "prior_desc": "N(mu0=0.1, tau0^2=2.5e-05)",
+      "mle_est": 0.07712716,
+      "bayes_post_mean": 0.09529700065534487,
+      "ratio_bayes_over_mle": 1.23558290821735
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 100,
+      "prior_regime": "Forte",
+      "prior_desc": "Gamma(a0=500.0, b0=50000.0) em beta",
+      "mle_est": 0.04830788397154755,
+      "bayes_post_mean": 0.034263817192634265,
+      "ratio_bayes_over_mle": 0.7092800258611001
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 450,
+      "prior_regime": "Fraca",
+      "prior_desc": "N(mu0=0.05, tau0^2=0.01)",
+      "mle_est": 0.04796673733333332,
+      "bayes_post_mean": 0.04796883052853362,
+      "ratio_bayes_over_mle": 1.0000436384735896
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 450,
+      "prior_regime": "Fraca",
+      "prior_desc": "Gamma(a0=1.0, b0=1.0) em beta",
+      "mle_est": 0.027857406282655286,
+      "bayes_post_mean": 0.02785984006912735,
+      "ratio_bayes_over_mle": 1.0000873658677112
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 450,
+      "prior_regime": "Moderada",
+      "prior_desc": "N(mu0=0.1, tau0^2=0.0004)",
+      "mle_est": 0.04796673733333332,
+      "bayes_post_mean": 0.04927362249738049,
+      "ratio_bayes_over_mle": 1.0272456547328888
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 450,
+      "prior_regime": "Moderada",
+      "prior_desc": "Gamma(a0=50.0, b0=5000.0) em beta",
+      "mle_est": 0.027857406282655286,
+      "bayes_post_mean": 0.02763663663734153,
+      "ratio_bayes_over_mle": 0.9920750107503291
+    },
+    {
+      "client": "client08",
+      "variable": "rtt_download_sec",
+      "model": "Normal-Normal",
+      "n_samples": 450,
+      "prior_regime": "Forte",
+      "prior_desc": "N(mu0=0.1, tau0^2=2.5e-05)",
+      "mle_est": 0.04796673733333332,
+      "bayes_post_mean": 0.0631548519787643,
+      "ratio_bayes_over_mle": 1.3166384767820423
+    },
+    {
+      "client": "client08",
+      "variable": "download_throughput_mbps",
+      "model": "Gama-Gama",
+      "n_samples": 450,
+      "prior_regime": "Forte",
+      "prior_desc": "Gamma(a0=500.0, b0=50000.0) em beta",
+      "mle_est": 0.027857406282655286,
+      "bayes_post_mean": 0.025870756878379298,
+      "ratio_bayes_over_mle": 0.9286850547348723
     }
   ],
   "lrt": [

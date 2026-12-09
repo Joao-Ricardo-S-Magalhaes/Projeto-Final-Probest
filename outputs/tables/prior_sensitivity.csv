@@ -1,0 +1,25 @@
+client,variable,model,n_samples,prior_regime,prior_desc,mle_est,bayes_post_mean,ratio_bayes_over_mle
+client08,rtt_download_sec,Normal-Normal,10,Fraca,"N(mu0=0.05, tau0^2=0.01)",0.0729912,0.07104886058122192,0.9733894028488629
+client08,download_throughput_mbps,Gama-Gama,10,Fraca,"Gamma(a0=1.0, b0=1.0) em beta",0.0564279562823763,0.056534281933006095,1.0018842725775452
+client08,rtt_download_sec,Normal-Normal,10,Moderada,"N(mu0=0.1, tau0^2=0.0004)",0.0729912,0.09183269442204801,1.2581337808125912
+client08,download_throughput_mbps,Gama-Gama,10,Moderada,"Gamma(a0=50.0, b0=5000.0) em beta",0.0564279562823763,0.039695182793151686,0.7034666042929039
+client08,rtt_download_sec,Normal-Normal,10,Forte,"N(mu0=0.1, tau0^2=2.5e-05)",0.0729912,0.09928757466541044,1.3602677400208578
+client08,download_throughput_mbps,Gama-Gama,10,Forte,"Gamma(a0=500.0, b0=50000.0) em beta",0.0564279562823763,0.016997595329082876,0.3012264921313764
+client08,rtt_download_sec,Normal-Normal,30,Fraca,"N(mu0=0.05, tau0^2=0.01)",0.07300503333333334,0.07231695638083568,0.9905749381778106
+client08,download_throughput_mbps,Gama-Gama,30,Fraca,"Gamma(a0=1.0, b0=1.0) em beta",0.047058016258547594,0.04709474529160315,1.0007805053416141
+client08,rtt_download_sec,Normal-Normal,30,Moderada,"N(mu0=0.1, tau0^2=0.0004)",0.07300503333333334,0.08475550191058802,1.1609542252190101
+client08,download_throughput_mbps,Gama-Gama,30,Moderada,"Gamma(a0=50.0, b0=5000.0) em beta",0.047058016258547594,0.04107013802543752,0.8727554047282552
+client08,rtt_download_sec,Normal-Normal,30,Forte,"N(mu0=0.1, tau0^2=2.5e-05)",0.07300503333333334,0.09797529801803556,1.3420348371144577
+client08,download_throughput_mbps,Gama-Gama,30,Forte,"Gamma(a0=500.0, b0=50000.0) em beta",0.047058016258547594,0.02265982790766804,0.48152960344035156
+client08,rtt_download_sec,Normal-Normal,100,Fraca,"N(mu0=0.05, tau0^2=0.01)",0.07712716,0.07686765485671095,0.9966353597968725
+client08,download_throughput_mbps,Gama-Gama,100,Fraca,"Gamma(a0=1.0, b0=1.0) em beta",0.04830788397154755,0.048318900764827664,1.0002280537331465
+client08,rtt_download_sec,Normal-Normal,100,Moderada,"N(mu0=0.1, tau0^2=0.0004)",0.07712716,0.08157594517708744,1.0576811745316104
+client08,download_throughput_mbps,Gama-Gama,100,Moderada,"Gamma(a0=50.0, b0=5000.0) em beta",0.04830788397154755,0.04621191315810513,0.9566122412921895
+client08,rtt_download_sec,Normal-Normal,100,Forte,"N(mu0=0.1, tau0^2=2.5e-05)",0.07712716,0.09529700065534487,1.23558290821735
+client08,download_throughput_mbps,Gama-Gama,100,Forte,"Gamma(a0=500.0, b0=50000.0) em beta",0.04830788397154755,0.034263817192634265,0.7092800258611001
+client08,rtt_download_sec,Normal-Normal,450,Fraca,"N(mu0=0.05, tau0^2=0.01)",0.04796673733333332,0.04796883052853362,1.0000436384735896
+client08,download_throughput_mbps,Gama-Gama,450,Fraca,"Gamma(a0=1.0, b0=1.0) em beta",0.027857406282655286,0.02785984006912735,1.0000873658677112
+client08,rtt_download_sec,Normal-Normal,450,Moderada,"N(mu0=0.1, tau0^2=0.0004)",0.04796673733333332,0.04927362249738049,1.0272456547328888
+client08,download_throughput_mbps,Gama-Gama,450,Moderada,"Gamma(a0=50.0, b0=5000.0) em beta",0.027857406282655286,0.02763663663734153,0.9920750107503291
+client08,rtt_download_sec,Normal-Normal,450,Forte,"N(mu0=0.1, tau0^2=2.5e-05)",0.04796673733333332,0.0631548519787643,1.3166384767820423
+client08,download_throughput_mbps,Gama-Gama,450,Forte,"Gamma(a0=500.0, b0=50000.0) em beta",0.027857406282655286,0.025870756878379298,0.9286850547348723
